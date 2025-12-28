@@ -102,10 +102,7 @@ export default function Nav() {
           </Container>
         </div>
       )}
-
-      <Container className="pb-4">
-        <MenuGroup title="Our Services" items={nav.services} />
-      </Container>
+      
     </header>
   );
 }
